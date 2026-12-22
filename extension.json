@@ -1,0 +1,7 @@
+{
+  "name": "Encode and Decode",
+  "description": "Base64, URL and HTML encoding, JWT decoding, and SHA-256, SHA-1 and MD5 hashes of what you type",
+  "keyword": "enc",
+  "icon": "🔐",
+  "command": "osascript -l JavaScript encode.js"
+}
